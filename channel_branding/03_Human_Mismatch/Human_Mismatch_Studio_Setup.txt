@@ -53,8 +53,8 @@ Country of residence:
 Bangladesh
 (IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
 
-Channel Keywords (DIRECT COPY — 482/500 chars, paste straight into Keywords box):
-human mismatch, evolutionary psychology, psychology documentary, human brain explained, neuroscience documentary, human behavior, ancient brain modern world, dopamine explained, sleep science, human evolution, biology documentary, cognitive biases, mental habits, modern stress science, human body paradoxes, brain science, behavioral science, attention span, human nature explained, science documentary, why we do what we do, psychology facts, mind explained, evolution documentary
+Channel Keywords (DIRECT COPY — 453/500 chars, paste straight into Keywords box):
+human mismatch, psychology, evolutionary psychology, psychology documentary, ancient humans, human ancestors, human evolution, neuroscience, human brain, human behavior, science documentary, biology, animated videos, mental health, dopamine, sleep science, attention span, memory, cognitive biases, anxiety, stress management, self improvement, habits, emotional intelligence, modern world, brain science, why we do what we do, human nature, edutainment
 
 ----------------------------------------------------------------------
 6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
@@ -102,8 +102,8 @@ Business inquiries: yourbusiness@email.com
 
 #PsychologyDocumentary #HumanBrain #HumanMismatch
 
-Default Video Tags (DIRECT COPY — 292/500 chars, leaves ~208 chars for episode-specific tags):
-human mismatch, psychology documentary, evolutionary psychology, human brain, neuroscience explained, human behavior, ancient brain, modern world, human evolution, dopamine science, sleep science, cognitive psychology, brain documentary, human biology, behavioral science, science documentary
+Default Video Tags (DIRECT COPY — 471/500 chars — competitor-verified high-value tags):
+human mismatch, psychology documentary, evolutionary psychology, psychology, ancient humans, human ancestors, human evolution, neuroscience explained, human brain, human behavior, science documentary, animated science, biology documentary, mental health, dopamine science, sleep science, attention span, memory, cognitive biases, anxiety, stress management, modern habits, brain science, behavioral science, human nature explained, ancient brain modern world, edutainment
 
 ----------------------------------------------------------------------
 8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS

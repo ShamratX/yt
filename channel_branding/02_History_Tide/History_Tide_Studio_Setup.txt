@@ -53,8 +53,8 @@ Country of residence:
 Bangladesh
 (IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
 
-Channel Keywords (DIRECT COPY — 468/500 chars, paste straight into Keywords box):
-history tide, history documentary, world history, animated history, ancient empires, historical maps, borders explained, military history, geography history, rise and fall of empires, geopolitics explained, ancient civilizations, battle strategy, forgotten history, medieval history, modern history documentary, empire documentary, map history, world wars explained, historical geography, strange borders, history explained, cinematic history, civilization documentary
+Channel Keywords (DIRECT COPY — 470/500 chars, paste straight into Keywords box):
+history tide, history, history documentary, animated history, world history, military history, ancient history, historical documentary, animated documentary, war history, historical stories, ancient empires, rise and fall of empires, battles, strategy, tactics, historical maps, world map, world geography, borders explained, geopolitics explained, european history, medieval history, ancient civilizations, forgotten history, history explained, map history, edutainment
 
 ----------------------------------------------------------------------
 6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
@@ -102,8 +102,8 @@ Business inquiries: yourbusiness@email.com
 
 #HistoryDocumentary #WorldHistory #HistoryTide
 
-Default Video Tags (DIRECT COPY — 299/500 chars, leaves ~201 chars for episode-specific tags):
-history tide, history documentary, world history, animated history, ancient empires, historical maps, borders explained, military history, geography explained, rise and fall of empires, forgotten history, ancient civilizations, geopolitics history, history explained, map documentary, empire history
+Default Video Tags (DIRECT COPY — 488/500 chars — competitor-verified high-value tags):
+history tide, history documentary, animated history, world history, military history, ancient history, historical documentary, animated documentary, war history, historical stories, ancient empires, rise and fall of empires, decisive battles, battle strategy, historical maps, world map, world geography, borders explained, strange borders, geopolitics explained, european history, medieval history, ancient civilizations, forgotten history, empire history, history explained, edutainment
 
 ----------------------------------------------------------------------
 8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS

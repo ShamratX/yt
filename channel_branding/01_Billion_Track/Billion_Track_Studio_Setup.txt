@@ -53,8 +53,8 @@ Country of residence:
 Bangladesh
 (IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
 
-Channel Keywords (DIRECT COPY — 478/500 chars, paste straight into Keywords box):
-billion track, finance documentary, business documentary, financial history, economic crashes, billion dollar scams, corporate fraud, rise and fall of companies, wall street history, business empires, money explained, global economics, market crash documentary, white collar crime, startup failures, billionaire stories, stock market history, economic collapse, how money works, company downfall, investigative business, financial scandals, modern economics, business case study
+Channel Keywords (DIRECT COPY — 470/500 chars, paste straight into Keywords box):
+billion track, finance, business documentary, money stories, how money works, finance explained, business stories, company stories, animated business, stock market, financial markets, investing, personal finance, economics explained, us economy, wealth inequality, financial history, market crash, billion dollar scams, corporate fraud, startup stories, wall street history, rise and fall, global economics, how companies make money, white collar crime, business empires
 
 ----------------------------------------------------------------------
 6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
@@ -102,8 +102,8 @@ Business inquiries: yourbusiness@email.com
 
 #FinanceDocumentary #BusinessHistory #BillionTrack
 
-Default Video Tags (DIRECT COPY — 301/500 chars, leaves ~199 chars for episode-specific tags):
-billion track, finance documentary, business documentary, financial history, market crash, business empires, billion dollar scam, corporate collapse, money explained, wall street documentary, economic history, rise and fall, white collar crime, global economics, business case study, finance explained
+Default Video Tags (DIRECT COPY — 488/500 chars — competitor-verified high-value tags):
+billion track, finance documentary, business documentary, money stories, how money works, finance explained, business stories, company stories, animated business, stock market history, financial markets, investing, economics explained, us economy, wealth, financial history, market crash, billion dollar scam, corporate collapse, corporate fraud, startup failures, wall street documentary, rise and fall, how companies make money, global economics, white collar crime, business case study
 
 ----------------------------------------------------------------------
 8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS
