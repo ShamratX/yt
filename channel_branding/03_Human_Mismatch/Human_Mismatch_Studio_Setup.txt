@@ -19,11 +19,17 @@ Video Watermark Display Time:
 Entire video
 
 ----------------------------------------------------------------------
-2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 332/1000 chars)
+2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 817/1000 chars)
 ----------------------------------------------------------------------
-Human Mismatch explores evolutionary psychology, neuroscience, human behavior, and why an ancient brain and body struggle inside the modern world. Through clear visual storytelling and evidence-backed science, we unpack sleep, dopamine, habits, and the hidden paradoxes of the human mind.
+Human Mismatch is an educational channel that explores evolutionary psychology, neuroscience, human behavior, and why an ancient brain and body struggle inside the modern world.
 
-Business inquiries: yourbusiness@email.com
+Every video is researched using peer-reviewed studies, academic papers, and credible scientific sources, all of which are cited in the description of each video. The goal is simple: take complex questions about the human mind and body and explain them in a way that is easy to understand, fascinating to watch, and genuinely backed by science.
+
+From why modern screens hijack sleep and dopamine to the strange evolutionary quirks still running inside your brain today, if there is a puzzle worth unpacking about being human, it belongs here.
+
+New videos regularly. All sources always cited.
+
+For business inquiries: yourbusiness@email.com
 
 ----------------------------------------------------------------------
 3. CUSTOMIZATION > HOME TAB (LAYOUT)

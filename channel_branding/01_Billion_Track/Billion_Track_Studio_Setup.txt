@@ -19,11 +19,17 @@ Video Watermark Display Time:
 Entire video
 
 ----------------------------------------------------------------------
-2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 357/1000 chars)
+2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 784/1000 chars)
 ----------------------------------------------------------------------
-Billion Track explores the real stories behind the world's biggest financial crashes, billion-dollar scams, corporate empires, and global economics. Through clear visual storytelling and deep research, we break down how massive fortunes are built, how iconic companies collapse, and how modern money really works.
+Billion Track is an educational channel that explores financial history, corporate empires, billion-dollar scams, and the hidden economics behind how modern money really moves.
 
-Business inquiries: yourbusiness@email.com
+Every video is researched using public financial filings, court records, historical reports, and credible economic sources, all of which are cited in the description of each video. The goal is simple: take complex business and economic stories and explain them in a way that is clear, engaging to watch, and grounded in real facts.
+
+From historic Wall Street crashes to how massive fortunes and iconic companies rise and collapse, if there is a real story worth uncovering behind the numbers, it belongs here.
+
+New videos regularly. All sources always cited.
+
+For business inquiries: yourbusiness@email.com
 
 ----------------------------------------------------------------------
 3. CUSTOMIZATION > HOME TAB (LAYOUT)
