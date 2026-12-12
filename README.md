@@ -1,17 +1,18 @@
-# YouTube Channels & Live-Verified Viral Topic Vaults (6 Channels | 2,872 Unique Proven Hits)
+# YouTube Channels & Live-Verified Viral Topic Vaults (6 Channels | 3,000 Unique Clean Hits)
 
-> **100% Clean Structure — Zero Clutter:** Only `final_channel/` (Top 3 Locked Main Channels) and `backup_channel/` (3 Separate Backup Channels).  
-> **100% Real Live-Verified YouTube Data:** Every single topic is backed by a real, clickable YouTube video scraped from 200+ top viral channels (Popular-sorted) with **2,448 videos having >= 1,000,000+ real views** and **0% overlap across all 6 channels** (`2,872 / 2,872` unique videos).
+> **100% Clean Structure:** `final_channel/` (Top 3 Main Channels) and `backup_channel/` (3 Backup Channels) — exact **500 topics each** (`3,000 / 3,000` unique videos, **0% overlap**).
+> **100% Scrubbed & Live-Verified:** All dead memes, off-niche games/fiction, personal YouTuber drama, and ad-risk triggers removed. **2,677 videos have >= 1M real views** and **853 are fresh 2024-2026 momentum hits**.
+> **All 6 `@Handles` Verified `HTTP 404` Free on YouTube** as of 2026-12-12.
 
 ---
 
-## `final_channel/` — Top 3 Locked Main Channels
+## `final_channel/` — Top 3 Main Channels
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Human Mismatch** | `@HumanMismatch` | Human Origins, Brain/Sleep, Body Paradoxes & Ancient Life | **500** (`423` >= 1M) | [`final_channel_01_Human_Mismatch.md`](./final_channel/final_channel_01_Human_Mismatch.md) |
-| **#2** | **Border Ledger** | `@BorderLedger` | Empires (Rome, Ottoman, Vikings), Wars, Borders & History Maps | **500** (`500` >= 1.2M) | [`final_channel_02_Border_Ledger.md`](./final_channel/final_channel_02_Border_Ledger.md) |
-| **#3** | **Finance Tales** | `@FinanceTales` | Financial Crashes, Scams, Corporate Wars & Business History | **500** (`331` >= 1M) | [`final_channel_03_Finance_Tales.md`](./final_channel/final_channel_03_Finance_Tales.md) |
+| **#1** | **Sapiens Wiring** | `@SapiensWiring` | Human Origins, Brain/Sleep Mismatches, Body Paradoxes & Modern Psychology | **500** (`500` >= 1M, `108` recent) | [`final_channel_01_Sapiens_Wiring.md`](./final_channel/final_channel_01_Sapiens_Wiring.md) |
+| **#2** | **Redrawn Empires** | `@RedrawnEmpires` | Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps | **500** (`500` >= 1M, `111` recent) | [`final_channel_02_Redrawn_Empires.md`](./final_channel/final_channel_02_Redrawn_Empires.md) |
+| **#3** | **Fortune Postmortem** | `@FortunePostmortem` | Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics | **500** (`500` >= 1M, `182` recent) | [`final_channel_03_Fortune_Postmortem.md`](./final_channel/final_channel_03_Fortune_Postmortem.md) |
 
 ---
 
@@ -19,6 +20,6 @@
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Sapiens Sketchbook** | `@SapiensSketchbook` | Human Origins, Prehistory, Brain/Body & Science | **500** (`500` >= 4.1M) | [`backup_channel_01_Sapiens_Sketchbook.md`](./backup_channel/backup_channel_01_Sapiens_Sketchbook.md) |
-| **#2** | **Meridian Empires** | `@MeridianEmpires` | Empires, Medieval History, Wars & Geopolitical Maps | **500** (`487` >= 1M) | [`backup_channel_02_Meridian_Empires.md`](./backup_channel/backup_channel_02_Meridian_Empires.md) |
-| **#3** | **How Billions Work** | `@HowBillionsWork` | Finance, Macro Economy, Tech Giants, Scams & Wealth | **372** (`207` >= 1M) | [`backup_channel_03_How_Billions_Work.md`](./backup_channel/backup_channel_03_How_Billions_Work.md) |
+| **#1** | **Cortex Relics** | `@CortexRelics` | Ancient Brain Wiring, Human Evolution, Body Paradoxes & Behavioral Psychology | **500** (`496` >= 1M, `136` recent) | [`backup_channel_01_Cortex_Relics.md`](./backup_channel/backup_channel_01_Cortex_Relics.md) |
+| **#2** | **Shattered Borders** | `@ShatteredBorders` | Fallen Empires, Medieval Battles, Geopolitics & Strange World Borders | **500** (`486` >= 1M, `105` recent) | [`backup_channel_02_Shattered_Borders.md`](./backup_channel/backup_channel_02_Shattered_Borders.md) |
+| **#3** | **Crashed Fortunes** | `@CrashedFortunes` | Market Collapses, Business Downfalls, Frauds, Wealth & Macro Economics | **500** (`195` >= 1M, `211` recent) | [`backup_channel_03_Crashed_Fortunes.md`](./backup_channel/backup_channel_03_Crashed_Fortunes.md) |
