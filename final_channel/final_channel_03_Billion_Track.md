@@ -1,4 +1,4 @@
-# Finance Tales (`@FinanceTalesDoc`) — 500 Live-Verified Viral YouTube Topics
+# Billion Track (`@BillionTrack`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics (`Education`)
 > **100% Clean & Live-Verified:** Scraped from **52 top viral YouTube channels**, strictly scrubbed of dead memes, off-niche fiction/games, personal drama, and ad-risk triggers.

@@ -11,8 +11,8 @@
 | Rank | Channel Name | Verified `@Handle` | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
 | **#1** | **Human Mismatch** | `@HumanMismatchTV` | Human Origins, Ancient Brain, Sleep, Body Paradoxes & Psychology | **500** (`403` >= 1M) | [`final_channel_01_Human_Mismatch.md`](./final_channel/final_channel_01_Human_Mismatch.md) |
-| **#2** | **Empire Vault** | `@EmpireVaultCo` | Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps | **500** (`500` >= 1M) | [`final_channel_02_Empire_Vault.md`](./final_channel/final_channel_02_Empire_Vault.md) |
-| **#3** | **Finance Tales** | `@FinanceTalesDoc` | Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics | **500** (`500` >= 1M) | [`final_channel_03_Finance_Tales.md`](./final_channel/final_channel_03_Finance_Tales.md) |
+| **#2** | **History Tide** | `@HistoryTide` | Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps | **500** (`500` >= 1M) | [`final_channel_02_History_Tide.md`](./final_channel/final_channel_02_History_Tide.md) |
+| **#3** | **Billion Track** | `@BillionTrack` | Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics | **500** (`500` >= 1M) | [`final_channel_03_Billion_Track.md`](./final_channel/final_channel_03_Billion_Track.md) |
 
 ---
 
