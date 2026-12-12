@@ -10,7 +10,7 @@
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Sapiens Brain** | `@SapiensBrain` | Human Origins, Ancient Brain, Sleep, Body Paradoxes & Psychology | **500** (`403` >= 1M) | [`final_channel_01_Sapiens_Brain.md`](./final_channel/final_channel_01_Sapiens_Brain.md) |
+| **#1** | **Brain Faults** | `@BrainFaults` | Human Origins, Ancient Brain, Sleep, Body Paradoxes & Psychology | **500** (`403` >= 1M) | [`final_channel_01_Brain_Faults.md`](./final_channel/final_channel_01_Brain_Faults.md) |
 | **#2** | **Redrawn Empires** | `@RedrawnEmpires` | Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps | **500** (`500` >= 1M) | [`final_channel_02_Redrawn_Empires.md`](./final_channel/final_channel_02_Redrawn_Empires.md) |
 | **#3** | **Money Crashes** | `@MoneyCrashes` | Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics | **500** (`500` >= 1M) | [`final_channel_03_Money_Crashes.md`](./final_channel/final_channel_03_Money_Crashes.md) |
 
@@ -20,6 +20,6 @@
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Mind Biases** | `@MindBiases` | Cognitive Biases, Habits, Dopamine, Mental Traps & Behavioral Psychology | **500** (`0` >= 1M) | [`backup_channel_01_Mind_Biases.md`](./backup_channel/backup_channel_01_Mind_Biases.md) |
+| **#1** | **Habit Traps** | `@HabitTraps` | Cognitive Biases, Habits, Dopamine, Mental Traps & Behavioral Psychology | **500** (`0` >= 1M) | [`backup_channel_01_Habit_Traps.md`](./backup_channel/backup_channel_01_Habit_Traps.md) |
 | **#2** | **Shifted Borders** | `@ShiftedBorders` | Fallen Empires, Medieval Battles, Geopolitics & Strange World Borders | **500** (`486` >= 1M) | [`backup_channel_02_Shifted_Borders.md`](./backup_channel/backup_channel_02_Shifted_Borders.md) |
 | **#3** | **Billion Falls** | `@BillionFalls` | Market Collapses, Business Downfalls, Frauds, Wealth & Macro Economics | **500** (`195` >= 1M) | [`backup_channel_03_Billion_Falls.md`](./backup_channel/backup_channel_03_Billion_Falls.md) |
