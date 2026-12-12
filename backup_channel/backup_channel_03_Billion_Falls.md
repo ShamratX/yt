@@ -1,4 +1,4 @@
-# Crashed Fortunes (`@CrashedFortunes`) — 500 Live-Verified Viral YouTube Topics
+# Billion Falls (`@BillionFalls`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Market Collapses, Business Downfalls, Frauds, Wealth & Macro Economics (`Education`)
 > **100% Clean & Live-Verified:** Scraped from **44 top viral YouTube channels**, strictly scrubbed of dead memes, off-niche fiction/games, personal drama, and ad-risk triggers.

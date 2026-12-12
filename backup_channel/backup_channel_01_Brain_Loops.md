@@ -1,4 +1,4 @@
-# Modern Brain Traps (`@ModernBrainTraps`) — 500 Live-Verified Viral YouTube Topics
+# Brain Loops (`@BrainLoops`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Ancient Brain Wiring, Human Evolution, Body Paradoxes & Behavioral Psychology (`Education`)
 > **100% Pure Niche & Live-Verified:** Scraped from **19 top viral Psychology/Human-Origins YouTube channels**, strictly scrubbed of physics/engineering/space off-niche topics, dead memes, and ad-risk triggers.
