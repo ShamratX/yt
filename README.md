@@ -2,7 +2,7 @@
 
 > **100% Clean Structure:** `final_channel/` (Top 3 Main Channels) and `backup_channel/` (3 Backup Channels) — exact **500 topics each** (`3,000 / 3,000` unique videos, **0% overlap**).
 > **100% Pure Niche & Live-Verified:** Strictly scrubbed of off-niche, dead memes, games/fiction, personal drama, and ad-risk triggers. **2,084 videos have >= 1M real views**.
-> **All 6 Short 2-Word `@Handles` Live-Verified `HTTP 404` Free on YouTube** as of 2026-12-12.
+> **All 6 Short 2-Word Brands Double-Verified on YouTube (2026-12-12):** `HTTP 404` free `@Handle` AND `0` exact-name channel collisions.
 
 ---
 
@@ -10,7 +10,7 @@
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Wired Mind** | `@WiredMind` | Human Brain, Sleep, Origins, Body Paradoxes & Modern Psychology | **500** (`403` >= 1M) | [`final_channel_01_Wired_Mind.md`](./final_channel/final_channel_01_Wired_Mind.md) |
+| **#1** | **Sapiens Brain** | `@SapiensBrain` | Human Origins, Ancient Brain, Sleep, Body Paradoxes & Psychology | **500** (`403` >= 1M) | [`final_channel_01_Sapiens_Brain.md`](./final_channel/final_channel_01_Sapiens_Brain.md) |
 | **#2** | **Redrawn Empires** | `@RedrawnEmpires` | Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps | **500** (`500` >= 1M) | [`final_channel_02_Redrawn_Empires.md`](./final_channel/final_channel_02_Redrawn_Empires.md) |
 | **#3** | **Money Crashes** | `@MoneyCrashes` | Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics | **500** (`500` >= 1M) | [`final_channel_03_Money_Crashes.md`](./final_channel/final_channel_03_Money_Crashes.md) |
 
@@ -20,6 +20,6 @@
 
 | Rank | Channel Name | Verified `@Handle` (404 Free) | Niche (`Education`) | Verified Topics | File |
 |---:|---|---|---|---:|---|
-| **#1** | **Brain Loops** | `@BrainLoops` | Brain Mismatches, Habits, Dopamine, Evolution & Behavioral Psychology | **500** (`0` >= 1M) | [`backup_channel_01_Brain_Loops.md`](./backup_channel/backup_channel_01_Brain_Loops.md) |
-| **#2** | **Shattered Borders** | `@ShatteredBorders` | Fallen Empires, Medieval Battles, Geopolitics & Strange World Borders | **500** (`486` >= 1M) | [`backup_channel_02_Shattered_Borders.md`](./backup_channel/backup_channel_02_Shattered_Borders.md) |
+| **#1** | **Mind Biases** | `@MindBiases` | Cognitive Biases, Habits, Dopamine, Mental Traps & Behavioral Psychology | **500** (`0` >= 1M) | [`backup_channel_01_Mind_Biases.md`](./backup_channel/backup_channel_01_Mind_Biases.md) |
+| **#2** | **Shifted Borders** | `@ShiftedBorders` | Fallen Empires, Medieval Battles, Geopolitics & Strange World Borders | **500** (`486` >= 1M) | [`backup_channel_02_Shifted_Borders.md`](./backup_channel/backup_channel_02_Shifted_Borders.md) |
 | **#3** | **Billion Falls** | `@BillionFalls` | Market Collapses, Business Downfalls, Frauds, Wealth & Macro Economics | **500** (`195` >= 1M) | [`backup_channel_03_Billion_Falls.md`](./backup_channel/backup_channel_03_Billion_Falls.md) |

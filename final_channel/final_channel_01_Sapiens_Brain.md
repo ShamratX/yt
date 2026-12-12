@@ -1,4 +1,4 @@
-# Wired Mind (`@WiredMind`) — 500 Live-Verified Viral YouTube Topics
+# Sapiens Brain (`@SapiensBrain`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Human Origins, Brain/Sleep Mismatches, Body Paradoxes & Modern Psychology (`Education`)
 > **100% Pure Niche & Live-Verified:** Scraped from **44 top viral Psychology/Human-Origins YouTube channels**, strictly scrubbed of physics/engineering/space off-niche topics, dead memes, and ad-risk triggers.
