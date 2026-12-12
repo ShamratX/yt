@@ -1,0 +1,156 @@
+======================================================================
+YOUTUBE STUDIO COMPLETE SETUP PACK — BILLION TRACK
+======================================================================
+Upload-Ready Image Files (in this exact folder):
+- Profile Picture : billion_track_profile_1024x1024.png (1024x1024)
+- Channel Banner  : billion_track_banner_2560x1440.png (2560x1440, Mobile/Desktop/TV Safe)
+- Video Watermark : billion_track_watermark_150x150.png (150x150)
+
+----------------------------------------------------------------------
+1. CUSTOMIZATION > PROFILE (NAME, HANDLE & BRANDING)
+----------------------------------------------------------------------
+Channel Name:
+Billion Track
+
+Handle:
+@BillionTrack
+
+Video Watermark Display Time:
+Entire video
+
+----------------------------------------------------------------------
+2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 825/1000 chars)
+----------------------------------------------------------------------
+Billion Track uncovers the real stories behind the world's biggest financial crashes, corporate empires, billion-dollar scams, and hidden economic forces shaping global wealth.
+
+Every documentary breaks down how massive fortunes are built, how iconic companies rise and collapse, and how Wall Street, central banks, and tech giants actually move money behind closed doors. Clear visual storytelling, verified financial history, and deep research without hype or jargon.
+
+New long-form documentaries every week, plus fast breakdowns in Shorts.
+
+Topics we cover:
+- Historic Market Crashes and Financial Bubbles
+- Billion-Dollar Scams and Corporate Fraud
+- Rise and Fall of Global Business Empires
+- Modern Economics, Money Systems, and Geopolitics
+
+Subscribe to follow the money.
+
+Business and inquiries: yourbusiness@email.com
+
+----------------------------------------------------------------------
+3. CUSTOMIZATION > HOME TAB (LAYOUT)
+----------------------------------------------------------------------
+Featured Sections (recommended order):
+1. Popular videos
+2. Videos
+3. Shorts
+4. Playlists
+
+----------------------------------------------------------------------
+4. SETTINGS > GENERAL
+----------------------------------------------------------------------
+Default units (Currency):
+USD - US Dollar
+
+----------------------------------------------------------------------
+5. SETTINGS > CHANNEL > BASIC INFO
+----------------------------------------------------------------------
+Country of residence:
+Bangladesh
+(IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
+
+Channel Keywords (DIRECT COPY — 478/500 chars, paste straight into Keywords box):
+billion track, finance documentary, business documentary, financial history, economic crashes, billion dollar scams, corporate fraud, rise and fall of companies, wall street history, business empires, money explained, global economics, market crash documentary, white collar crime, startup failures, billionaire stories, stock market history, economic collapse, how money works, company downfall, investigative business, financial scandals, modern economics, business case study
+
+----------------------------------------------------------------------
+6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
+----------------------------------------------------------------------
+Audience:
+No, set this channel as not made for kids. I never upload content that's made for kids.
+
+Advertisements:
+Leave Disable interest-based ads UNCHECKED (keeps full high-RPM ad auction active)
+
+Clips:
+CHECK Allow viewers to clip my content
+
+Feature Eligibility:
+1. Intermediate features: Verify Phone Number (unlocks >15 min videos + custom thumbnails)
+2. Advanced features: Complete Video Verification or Valid ID before first upload
+
+----------------------------------------------------------------------
+7. SETTINGS > UPLOAD DEFAULTS > BASIC INFO
+----------------------------------------------------------------------
+Title:
+(Leave blank — enter unique high-CTR title per episode)
+
+Visibility:
+Unlisted
+(Best practice: upload Unlisted so 2K/4K processing, copyright check, ad suitability, end screens, cards, and A/B thumbnail setup finish cleanly before publishing.)
+
+Default Description Template (DIRECT COPY — replace bracketed lines per video):
+[1-2 sentence hook summarizing the core mystery and stakes of this episode.]
+
+In this documentary from Billion Track, we trace the exact financial mechanics, hidden decisions, and turning points behind [TOPIC NAME].
+
+Chapters:
+00:00 The Hook
+01:30 The Rise
+06:00 The Hidden Flaw
+12:00 The Collapse
+17:00 The Aftermath
+
+Subscribe to Billion Track for weekly deep-dive documentaries on financial history, corporate empires, and billion-dollar scandals.
+
+Disclaimer: This video is for educational and documentary purposes only and is not financial or investment advice. All events are researched from public records, historical reports, and financial filings.
+
+Business inquiries: yourbusiness@email.com
+
+#FinanceDocumentary #BusinessHistory #BillionTrack
+
+Default Video Tags (DIRECT COPY — 301/500 chars, leaves ~199 chars for episode-specific tags):
+billion track, finance documentary, business documentary, financial history, market crash, business empires, billion dollar scam, corporate collapse, money explained, wall street documentary, economic history, rise and fall, white collar crime, global economics, business case study, finance explained
+
+----------------------------------------------------------------------
+8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS
+----------------------------------------------------------------------
+Automatic chapters:
+CHECKED
+
+Featured places / Automatic concepts:
+CHECKED
+
+License:
+Standard YouTube License
+
+Category:
+Education
+
+Video language:
+English (United States)
+
+Caption certification:
+None
+
+Title and description language:
+English (United States)
+
+Comments:
+On — Moderation: Basic (Hold potentially inappropriate comments for review)
+
+Show how many viewers like this video:
+CHECKED
+
+----------------------------------------------------------------------
+9. SETTINGS > COMMUNITY > AUTOMATED FILTERS
+----------------------------------------------------------------------
+Block links:
+CHECKED (blocks crypto and scam comment bots)
+
+----------------------------------------------------------------------
+10. DAY-1 PLAYLISTS TO CREATE (FOR SESSION WATCH TIME)
+----------------------------------------------------------------------
+1. Billion-Dollar Scams and Corporate Frauds
+2. Historic Market Crashes and Financial Collapses
+3. Rise and Fall of Global Empires
+4. How Modern Money and Economics Really Work

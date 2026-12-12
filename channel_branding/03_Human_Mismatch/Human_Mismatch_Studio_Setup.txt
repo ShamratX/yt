@@ -1,0 +1,156 @@
+======================================================================
+YOUTUBE STUDIO COMPLETE SETUP PACK — HUMAN MISMATCH
+======================================================================
+Upload-Ready Image Files (in this exact folder):
+- Profile Picture : human_mismatch_profile_1024x1024.png (1024x1024)
+- Channel Banner  : human_mismatch_banner_2560x1440.png (2560x1440, Mobile/Desktop/TV Safe)
+- Video Watermark : human_mismatch_watermark_150x150.png (150x150)
+
+----------------------------------------------------------------------
+1. CUSTOMIZATION > PROFILE (NAME, HANDLE & BRANDING)
+----------------------------------------------------------------------
+Channel Name:
+Human Mismatch
+
+Handle:
+@HumanMismatchTV
+
+Video Watermark Display Time:
+Entire video
+
+----------------------------------------------------------------------
+2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 836/1000 chars)
+----------------------------------------------------------------------
+Human Mismatch explores why an ancient human brain and body struggle inside the modern world.
+
+We evolved over hundreds of thousands of years for survival, scarcity, and tight-knit tribes — yet today we live inside screens, artificial light, endless notifications, and modern stress. Every documentary unpacks evolutionary psychology, neuroscience, sleep science, and hidden human body paradoxes in clear, captivating visual stories.
+
+New deep-dive documentaries every week, plus fast insights in Shorts.
+
+Topics we cover:
+- Evolutionary Psychology and Ancient Brain Wiring
+- Why Modern Habits Hijack Dopamine, Focus, and Sleep
+- Strange Paradoxes of the Human Body and Mind
+- Science-Backed Insights Into Human Behavior
+
+Subscribe to understand the software running inside your own mind.
+
+Business and inquiries: yourbusiness@email.com
+
+----------------------------------------------------------------------
+3. CUSTOMIZATION > HOME TAB (LAYOUT)
+----------------------------------------------------------------------
+Featured Sections (recommended order):
+1. Popular videos
+2. Videos
+3. Shorts
+4. Playlists
+
+----------------------------------------------------------------------
+4. SETTINGS > GENERAL
+----------------------------------------------------------------------
+Default units (Currency):
+USD - US Dollar
+
+----------------------------------------------------------------------
+5. SETTINGS > CHANNEL > BASIC INFO
+----------------------------------------------------------------------
+Country of residence:
+Bangladesh
+(IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
+
+Channel Keywords (DIRECT COPY — 482/500 chars, paste straight into Keywords box):
+human mismatch, evolutionary psychology, psychology documentary, human brain explained, neuroscience documentary, human behavior, ancient brain modern world, dopamine explained, sleep science, human evolution, biology documentary, cognitive biases, mental habits, modern stress science, human body paradoxes, brain science, behavioral science, attention span, human nature explained, science documentary, why we do what we do, psychology facts, mind explained, evolution documentary
+
+----------------------------------------------------------------------
+6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
+----------------------------------------------------------------------
+Audience:
+No, set this channel as not made for kids. I never upload content that's made for kids.
+
+Advertisements:
+Leave Disable interest-based ads UNCHECKED (keeps full high-RPM ad auction active)
+
+Clips:
+CHECK Allow viewers to clip my content
+
+Feature Eligibility:
+1. Intermediate features: Verify Phone Number (unlocks >15 min videos + custom thumbnails)
+2. Advanced features: Complete Video Verification or Valid ID before first upload
+
+----------------------------------------------------------------------
+7. SETTINGS > UPLOAD DEFAULTS > BASIC INFO
+----------------------------------------------------------------------
+Title:
+(Leave blank — enter unique high-CTR title per episode)
+
+Visibility:
+Unlisted
+(Best practice: upload Unlisted so 2K/4K processing, copyright check, ad suitability, end screens, cards, and A/B thumbnail setup finish cleanly before publishing.)
+
+Default Description Template (DIRECT COPY — replace bracketed lines per video):
+[1-2 sentence hook introducing the evolutionary mismatch or psychological puzzle of this episode.]
+
+In this documentary from Human Mismatch, we explore the neuroscience, evolutionary history, and hidden science behind [TOPIC NAME].
+
+Chapters:
+00:00 The Modern Paradox
+01:30 How Our Ancient Brain Evolved
+06:30 What Changed in the Modern World
+12:00 The Hidden Science
+16:30 What This Means for You
+
+Subscribe to Human Mismatch for weekly documentaries on evolutionary psychology, brain science, and human behavior.
+
+Disclaimer: This video is for educational and informational purposes only and is not medical or mental health advice. Research is drawn from peer-reviewed psychology, biology, and neuroscience literature.
+
+Business inquiries: yourbusiness@email.com
+
+#PsychologyDocumentary #HumanBrain #HumanMismatch
+
+Default Video Tags (DIRECT COPY — 292/500 chars, leaves ~208 chars for episode-specific tags):
+human mismatch, psychology documentary, evolutionary psychology, human brain, neuroscience explained, human behavior, ancient brain, modern world, human evolution, dopamine science, sleep science, cognitive psychology, brain documentary, human biology, behavioral science, science documentary
+
+----------------------------------------------------------------------
+8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS
+----------------------------------------------------------------------
+Automatic chapters:
+CHECKED
+
+Featured places / Automatic concepts:
+CHECKED
+
+License:
+Standard YouTube License
+
+Category:
+Education
+
+Video language:
+English (United States)
+
+Caption certification:
+None
+
+Title and description language:
+English (United States)
+
+Comments:
+On — Moderation: Basic (Hold potentially inappropriate comments for review)
+
+Show how many viewers like this video:
+CHECKED
+
+----------------------------------------------------------------------
+9. SETTINGS > COMMUNITY > AUTOMATED FILTERS
+----------------------------------------------------------------------
+Block links:
+CHECKED (blocks crypto and scam comment bots)
+
+----------------------------------------------------------------------
+10. DAY-1 PLAYLISTS TO CREATE (FOR SESSION WATCH TIME)
+----------------------------------------------------------------------
+1. Ancient Brains in a Modern World
+2. Sleep, Energy, and Human Body Paradoxes
+3. Dopamine, Focus, and Modern Habits
+4. Hidden Psychology of Human Behavior

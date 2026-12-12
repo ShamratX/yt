@@ -1,0 +1,156 @@
+======================================================================
+YOUTUBE STUDIO COMPLETE SETUP PACK — HISTORY TIDE
+======================================================================
+Upload-Ready Image Files (in this exact folder):
+- Profile Picture : history_tide_profile_1024x1024.png (1024x1024)
+- Channel Banner  : history_tide_banner_2560x1440.png (2560x1440, Mobile/Desktop/TV Safe)
+- Video Watermark : history_tide_watermark_150x150.png (150x150)
+
+----------------------------------------------------------------------
+1. CUSTOMIZATION > PROFILE (NAME, HANDLE & BRANDING)
+----------------------------------------------------------------------
+Channel Name:
+History Tide
+
+Handle:
+@HistoryTide
+
+Video Watermark Display Time:
+Entire video
+
+----------------------------------------------------------------------
+2. CUSTOMIZATION > PROFILE > DESCRIPTION (DIRECT COPY — 824/1000 chars)
+----------------------------------------------------------------------
+History Tide explores how empires rise, borders shift, and decisive wars reshape the world map.
+
+Through cinematic visual storytelling, clear animated maps, and deeply researched historical narratives, every episode reveals the hidden geography, leadership decisions, and turning points behind human civilization. From ancient conquests and forgotten kingdoms to strange modern borders and geopolitical rivalries, we bring world history to life without textbook boredom.
+
+New full-length history documentaries every week, plus fast map stories in Shorts.
+
+Topics we cover:
+- Rise and Fall of Great Empires
+- Decisive Battles and Military Strategy
+- Strange Borders and Historical Geography
+- Untold Chapters of World History
+
+Subscribe and watch history unfold across the map.
+
+Business and inquiries: yourbusiness@email.com
+
+----------------------------------------------------------------------
+3. CUSTOMIZATION > HOME TAB (LAYOUT)
+----------------------------------------------------------------------
+Featured Sections (recommended order):
+1. Popular videos
+2. Videos
+3. Shorts
+4. Playlists
+
+----------------------------------------------------------------------
+4. SETTINGS > GENERAL
+----------------------------------------------------------------------
+Default units (Currency):
+USD - US Dollar
+
+----------------------------------------------------------------------
+5. SETTINGS > CHANNEL > BASIC INFO
+----------------------------------------------------------------------
+Country of residence:
+Bangladesh
+(IMPORTANT: Always match your real legal residence and AdSense/KYC country. Never fake United States here. US Tier-1 audience targeting comes from setting Video Language and Title/Description Language to English United States below.)
+
+Channel Keywords (DIRECT COPY — 468/500 chars, paste straight into Keywords box):
+history tide, history documentary, world history, animated history, ancient empires, historical maps, borders explained, military history, geography history, rise and fall of empires, geopolitics explained, ancient civilizations, battle strategy, forgotten history, medieval history, modern history documentary, empire documentary, map history, world wars explained, historical geography, strange borders, history explained, cinematic history, civilization documentary
+
+----------------------------------------------------------------------
+6. SETTINGS > CHANNEL > ADVANCED SETTINGS & FEATURE ELIGIBILITY
+----------------------------------------------------------------------
+Audience:
+No, set this channel as not made for kids. I never upload content that's made for kids.
+
+Advertisements:
+Leave Disable interest-based ads UNCHECKED (keeps full high-RPM ad auction active)
+
+Clips:
+CHECK Allow viewers to clip my content
+
+Feature Eligibility:
+1. Intermediate features: Verify Phone Number (unlocks >15 min videos + custom thumbnails)
+2. Advanced features: Complete Video Verification or Valid ID before first upload
+
+----------------------------------------------------------------------
+7. SETTINGS > UPLOAD DEFAULTS > BASIC INFO
+----------------------------------------------------------------------
+Title:
+(Leave blank — enter unique high-CTR title per episode)
+
+Visibility:
+Unlisted
+(Best practice: upload Unlisted so 2K/4K processing, copyright check, ad suitability, end screens, cards, and A/B thumbnail setup finish cleanly before publishing.)
+
+Default Description Template (DIRECT COPY — replace bracketed lines per video):
+[1-2 sentence hook introducing the historical mystery, empire, or turning point of this episode.]
+
+In this documentary from History Tide, we trace the maps, turning points, and hidden forces behind [TOPIC NAME].
+
+Chapters:
+00:00 The Turning Point
+01:45 The Origins
+07:00 The Expansion
+14:00 The Breaking Point
+20:00 The Legacy on Today's Map
+
+Subscribe to History Tide for weekly visual documentaries on empires, wars, borders, and world history.
+
+Note: This documentary is created for educational and historical storytelling purposes based on historical archives, geographical records, and academic sources.
+
+Business inquiries: yourbusiness@email.com
+
+#HistoryDocumentary #WorldHistory #HistoryTide
+
+Default Video Tags (DIRECT COPY — 299/500 chars, leaves ~201 chars for episode-specific tags):
+history tide, history documentary, world history, animated history, ancient empires, historical maps, borders explained, military history, geography explained, rise and fall of empires, forgotten history, ancient civilizations, geopolitics history, history explained, map documentary, empire history
+
+----------------------------------------------------------------------
+8. SETTINGS > UPLOAD DEFAULTS > ADVANCED SETTINGS
+----------------------------------------------------------------------
+Automatic chapters:
+CHECKED
+
+Featured places / Automatic concepts:
+CHECKED
+
+License:
+Standard YouTube License
+
+Category:
+Education
+
+Video language:
+English (United States)
+
+Caption certification:
+None
+
+Title and description language:
+English (United States)
+
+Comments:
+On — Moderation: Basic (Hold potentially inappropriate comments for review)
+
+Show how many viewers like this video:
+CHECKED
+
+----------------------------------------------------------------------
+9. SETTINGS > COMMUNITY > AUTOMATED FILTERS
+----------------------------------------------------------------------
+Block links:
+CHECKED (blocks crypto and scam comment bots)
+
+----------------------------------------------------------------------
+10. DAY-1 PLAYLISTS TO CREATE (FOR SESSION WATCH TIME)
+----------------------------------------------------------------------
+1. Rise and Fall of World Empires
+2. Strange Borders and Geography Explained
+3. Turning Points and Decisive Wars
+4. Forgotten Civilizations and Untold History
