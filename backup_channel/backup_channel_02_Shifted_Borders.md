@@ -1,4 +1,4 @@
-# Shifted Borders (`@ShiftedBorders`) — 500 Live-Verified Viral YouTube Topics
+# Shifted Borders (`@ShiftedBordersTV`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Fallen Empires, Medieval Battles, Geopolitics & Strange World Borders (`Education`)
 > **100% Clean & Live-Verified:** Scraped from **39 top viral YouTube channels**, strictly scrubbed of dead memes, off-niche fiction/games, personal drama, and ad-risk triggers.
