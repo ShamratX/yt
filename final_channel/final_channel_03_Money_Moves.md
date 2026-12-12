@@ -1,4 +1,4 @@
-# Money Crashes (`@MoneyCrashes`) — 500 Live-Verified Viral YouTube Topics
+# Money Moves (`@MoneyMoves`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Financial Crashes, Mega Scams, Corporate Wars, Billionaires & Global Economics (`Education`)
 > **100% Clean & Live-Verified:** Scraped from **52 top viral YouTube channels**, strictly scrubbed of dead memes, off-niche fiction/games, personal drama, and ad-risk triggers.

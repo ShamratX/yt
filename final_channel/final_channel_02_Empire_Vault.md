@@ -1,4 +1,4 @@
-# Redrawn Empires (`@RedrawnEmpires`) — 500 Live-Verified Viral YouTube Topics
+# Empire Vault (`@EmpireVault`) — 500 Live-Verified Viral YouTube Topics
 
 > **Niche:** Empires (Rome, Ottoman, Mongols, Vikings), Wars, Borders & World History Maps (`Education`)
 > **100% Clean & Live-Verified:** Scraped from **37 top viral YouTube channels**, strictly scrubbed of dead memes, off-niche fiction/games, personal drama, and ad-risk triggers.
